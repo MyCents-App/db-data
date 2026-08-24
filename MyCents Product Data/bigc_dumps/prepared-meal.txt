@@ -1,0 +1,30 @@
+25503	นายอ๋อง เฉาก๊วยสำเร็จรูป 470 ก.		8857200080798	/v2/product/nai-ong-grass-jelly-470-g.25503
+25505	สวีทพุดดิ้ง รสไข่ 100 ก.		8858758000924	/v2/product/sweet-egg-pudding-100-g.25505
+26188	หมูปิ้งนมสด 1 ไม้ พร้อมทาน			/v2/product/grilled-pork-skewer.26188
+26941	ซีพี หมูดำคูโรบูตะ สเต๊กสันคอหมักพริกไทยดำ พร้อมปรุง 200 ก		8850653102604	/v2/product/cp-ready-to-cook-kurobuta-pork-collar-steak-in-black-pepper-sauce-200g.26941
+35830	หวานเย็น เฉาก๊วยในน้ำเชื่อม 160 ก. แพ็ก 5		8858996203637	/v2/product/wanyen-grass-jelly-in-syrup-160-g-x-5.35830
+36035	เอสแอนด์พี สปาเก็ตตี้คาโบนาร่า 220 ก.		8850231800069	/v2/product/s-p-spaghetti-carbonara-220-g.36035
+36036	เอสแอนด์พี มักกะโรนีอบชีส 280 ก.		8850231800649	/v2/product/s-p-baked-macaroni-cheese-280-g.36036
+44700	เอสแอนด์พี ควิกมีล บัวลอยมันม่วงมะพร้าวอ่อน แช่แข็ง 160 ก.	38	8850231510197	/v2/product/s-p-sweet-potato-bualoy-160-g.44700
+53473	โออิชิ เกี๊ยวซ่า เกี๊ยวซ่าสำเร็จรูปไส้กุ้ง 264 ก.	129	8859501300018	/v2/product/oishi-gyoza-w-shrimp-264-g.53473
+53476	โออิชิ คานิ ปูอัด คามาโบโกะ 250 ก.		8859501350068	/v2/product/oishi-kani-kamaboko-crab-stick-250-g.53476
+53478	โออิชิ อีทโตะ ราเมนหอยลายผัดพริกเผา 250 ก.		8859501350006	/v2/product/oishi-eato-stir-fried-ramen-with-clams-and-roasted-chilli-paste-250-g.53478
+53483	โออิชิ อีทโตะ เกี๊ยวซ่าไส้หมู 240 ก.	119	8859501300032	/v2/product/oishi-eato-steamed-pork-gyoza-12-pcs.53483
+55805	ส.ขอนแก่น หมูยอโบราณ 170 ก.		8850269018986	/v2/product/sor-khonkaen-classic-vietnamese-sausage-170-g.55805
+62455	ชอช้าง วุ้นเส้นอบหม้อดิน พร้อมปรุง 95 ก.		8859006400206	/v2/product/cho-chang-potted-vermicelli-95-g.62455
+92575	ไก่จ๊อใหญ่ พร้อมทาน 1 แถว (จำนวน 5 ลูก)			/v2/product/ready-to-eat-chicken-roll-large-size.92575
+94781	ไทสัน ไก่กรอบไม่มีกระดูก 200 ก.		8859646800114	/v2/product/tyson-crispy-chicken-strips-200-g.94781
+3735111	ชิมดู แกงมัสมั่นไก่พร้อมทาน 110 ก.		8857125746014	/v2/product/chim-doo-ready-meal-chicken-massaman-curry-110-g.3735111
+3735112	ชิมดู กะเพราไก่พร้อมทาน 110 ก.		8857125746045	/v2/product/chim-doo-ready-meal-stir-fried-chicken-with-basil-110-g.3735112
+3735113	ชิมดู ไก่ผัดขิงพร้อมทาน 110 ก.		8857125746069	/v2/product/chim-doo-ready-meal-stir-fried-chicken-with-ginger-110-g.3735113
+4303346	ดอยคำ น้ำแกงส้มเข้มข้น 100 ก.		8850773540065	/v2/product/doi-kham-concentrated-keang-som-soup-100-g.4303346
+4303348	ดอยคำ ซอสสปาเกตตี 180 ก.		8850773540089	/v2/product/doi-kham-spaghetti-sauce-180-g.4303348
+5027514	แม่แอ้ว น้ำพริกกากหมู รสต้มยำ 40 ก.		8857124818651	/v2/product/mae-aew-spicy-crispy-pork-rind-tom-yum-flavor-40-g.5027514
+5917798	ดอนเมือง เฉาก๊วยในน้ำเชื่อม 160 ก. แพ็ค 10		8852242111127	/v2/product/donmueng-chaokuay-grass-jelly-in-syrup-160-g-pack-10.5917798
+5917799	ดอนเมือง เฉาก๊วยแยกน้ำเชื่อม แบบชนิดก้อน เจ 1000 ก.		8852242111226	/v2/product/donmueng-chaokuay-jelly-separate-syrup-1000-g.5917799
+10124001	วี อาร์ เฟร็ช เป็ดย่างเกลือ 1 ตัว	299		/v2/product/we-are-fresh-salt-roasted-duck-whole-0266092.10124001
+10124002	วี อาร์ เฟร็ช เป็ดย่างเกลือ ครึ่งตัว			/v2/product/we-are-fresh-salt-roasted-duck-half-0215461.10124002
+10162955	บิ๊กซี แฮปปี้ ไพรซ์ โปร นักเก็ตไก่ 1000 ก.	215	8855117000045	/v2/product/big-c-happy-price-pro-chicken-nuggets-1000-g.10162955
+10162956	บิ๊กซี แฮปปี้ ไพรซ์ โปร ปีกไก่กลาง นิวออลีน 500 ก.	205	8855117000052	/v2/product/big-c-happy-price-pro-mid-wing-new-orlean-500-g.10162956
+10228226	ซีพี ไก่กรอบแช่แข็ง 800 ก.		8850653180282	/v2/product/cp-crispy-chicken-800-g.10228226
+11391681	วี อาร์ เฟร็ช ชุดไก่นิวออร์ลีนส์ 18 ชิ้น	179		/v2/product/we-are-fresh-new-orleans-chicken-set-18-pcs-0218464.11391681

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Food & Dining",
+    "product_count": 715,
+    "by_source": {
+      "makro-pro": 551,
+      "bigc": 164
+    },
+    "sample_brands": [
+      "AHH",
+      "ANGOON",
+      "ANLENE",
+      "ARO",
+      "AURA",
+      "BEAR BRAND",
+      "BEAR BRAND GOLD",
+      "BEAR BRAND IMM-D",
+      "BENG BENG",
+      "BENJARONG",
+      "BIRDY",
+      "BUN BUN",
+      "C-VITT",
+      "CALPIS LACTO",
+      "CARABAO"
+    ]
+  },
+  {
+    "name": "Health & Wellness",
+    "product_count": 289,
+    "by_source": {
+      "makro-pro": 100,
+      "bigc": 40,
+      "watsons-th": 149
+    },
+    "sample_brands": [
+      "3M NEXCARE 3M",
+      "AID FIRST",
+      "ALSOFF",
+      "ANLENE",
+      "ANSONT",
+      "APACHE",
+      "BABYLOVE",
+      "BELLA BY WATSONS",
+      "BENICE",
+      "BLACKMORES",
+      "BYE BYE FEVER",
+      "CARNATION",
+      "CATHY DOLL",
+      "CELIMAX",
+      "CENTRUM"
+    ]
+  },
+  {
+    "name": "Groceries",
+    "product_count": 136,
+    "by_source": {
+      "makro-pro": 100,
+      "bigc": 36
+    },
+    "sample_brands": [
+      "ARO",
+      "CHAMPION",
+      "DETTOL",
+      "DUCK",
+      "HERO",
+      "HI-CLEAN",
+      "KING'S STELLA 47",
+      "KING'S STELLA 74",
+      "KING'S STELLA 75",
+      "LIPON F",
+      "MAGICLEAN",
+      "MCD",
+      "OMO",
+      "PRO",
+      "PROMAX 49"
+    ]
+  },
+  {
+    "name": "Shopping",
+    "product_count": 110,
+    "by_source": {
+      "makro-pro": 110
+    },
+    "sample_brands": [
+      "A PRO",
+      "ACONATIC 149",
+      "ACONATIC 249",
+      "ACONATIC 459",
+      "ADIDAS",
+      "ANCHOR",
+      "ARO",
+      "ARO X WILLMEN",
+      "CROCODILE",
+      "FEST",
+      "ME-O",
+      "PANASONIC",
+      "PEDIGREE",
+      "PETZ FRIEND",
+      "ROYAL PORCELAIN"
+    ]
+  },
+  {
+    "name": "Transport",
+    "product_count": 0,
+    "merchant_count": 20,
+    "by_source": {
+      "curated": 20
+    },
+    "note": "No SKU-level products exist for this category (rides, transit, fuel, flights are services, not scannable items). See merchants.json for the curated brand/keyword list used by the pipeline's brand-lookup and keyword-match stages.",
+    "sample_brands": [
+      "Grab", "Bolt", "BTS Skytrain", "MRT", "Airport Rail Link",
+      "PTT Station", "Shell", "Bangchak", "Thai Airways", "AirAsia"
+    ]
+  },
+  {
+    "name": "Bills",
+    "product_count": 0,
+    "merchant_count": 15,
+    "by_source": {
+      "curated": 15
+    },
+    "note": "No SKU-level products exist for this category (utilities, telecom, insurance, loans are billed services). See merchants.json.",
+    "sample_brands": [
+      "AIS", "True Corporation / TrueMove H", "dtac", "3BB",
+      "Metropolitan Electricity Authority (MEA)", "Provincial Electricity Authority (PEA)",
+      "AIA", "Muang Thai Insurance"
+    ]
+  },
+  {
+    "name": "Entertainment",
+    "product_count": 0,
+    "merchant_count": 12,
+    "by_source": {
+      "curated": 12
+    },
+    "note": "No SKU-level products exist for this category (subscriptions, cinema, games are services). See merchants.json.",
+    "sample_brands": [
+      "Netflix", "Disney+ Hotstar", "Spotify", "Major Cineplex",
+      "SF Cinema", "Steam", "PlayStation Store"
+    ]
+  }
+]

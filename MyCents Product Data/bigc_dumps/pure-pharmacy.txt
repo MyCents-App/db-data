@@ -1,0 +1,40 @@
+58541	เมก้าวีแคร์ แนทซี ยัมมี กัมมีซ 25 ห่อ		8850769012682	/v2/product/mega-wecare-nat-c-gummyz-25-pouches.58541
+59621	อินเตอร์ฟาร์มา มัลติวิตามิน 20 เม็ด		8857122849251	/v2/product/interpharma-multivitamin-effervescent-tablets-20-tablets.59621
+60744	วันทัช ถุงยางอนามัย รุ่นซีโร่ซีโร่ทรี บาง 003 มม. ขนาด 52 มม. บรรจุ 3 ชิ้น		8852961009873	/v2/product/onetouch-condom-003-52-mm-3-pcs.60744
+65173	ศิริบัญชา ตรามงกุฎพญานาคคู่ เอทิลแอลกอฮอล์ 70% ขนาด 450 ซีซี.		8851124104592	/v2/product/siribuncha-mong-kud-phrayanak-koo-ethyl-alcohol-70-size-450-cc.65173
+65193	ไทเกอร์พล๊าส พรีเมียม พลาสเตอร์ปิดแผลแบบผ้า ขนาด XL 10 ชิ้น		8850672230104	/v2/product/tigerplast-elastic-fabric-adhesive-dressings-10-ea.65193
+65220	ตราเสือดาว ชุดกล่องปฐมพยาบาล (ใหญ่)		8853042000307	/v2/product/leopard-first-aid-set-large.65220
+65261	ไทเกอร์พล๊าส พลาสเตอร์ปิดแผลชนิดพลาสติกใส 10 ชิ้น		8850672334017	/v2/product/tigerplast-clear-plastic-adhesive-dressings-10-ea.65261
+65266	ตราเสือดาว น้ำเกลือล้างแผลแอลพีซาไลน์ 500 มล.		8853042001724	/v2/product/leopard-lpsaline-500-ml.65266
+65434	ไทเกอร์พล๊าส พลาสเตอร์ใสกันน้ำ 10 ชิ้น		8850672338176	/v2/product/tigerplast-transparent-waterproof-finger-plaster-10-ea.65434
+66617	เซียงเพียว ยาหม่องเหลือง 12 ก.		8850109001215	/v2/product/siang-pure-yellow-balm-12-g.66617
+66620	เซียงเพียว ยาดม สูตร 2 ขนาด 2 ซีซี		8850109011412	/v2/product/siang-pure-inhaler-formula-2-size-2-cc.66620
+73465	โยคีในรัศมีวงกลม แป้งสูตรเย็น 60 ก.		8858672900027	/v2/product/yoki-radiant-powder-60-g.73465
+73478	โมริฮาน่า มิลค์ แอนด์ คอลลาเจน เฟเชียล สครับ 100 ก.	110	2000006480002	/v2/product/morihana-milk-collagen-facial-scrub-100-g.73478
+73484	มายเซพติค มายบาซิน ซิ้งค์ เม็ดอมผสมซิงค์ รสส้ม 10 ก. 1 ซอง 10 เม็ด		8852294022013	/v2/product/myseptic-mybacin-lozenges-with-zinc-orange-flavor-10-tablets.73484
+83607	เซราวี มอยซ์เจอร์ไรซิ่ง โลชั่น 88 มล.	290	3337875597364	/v2/product/cerave-moisturizing-lotion-88-ml.83607
+88573	จีลัคกี้ หน้ากากอนามัย 3 ชั้น x 50 ชิ้น สีขาว	89	8857127150161	/v2/product/g-lucky-3-ply-surgical-mask-x-50-units-white-color.88573
+89418	ดิ ออริจินัล เฟรซมิลค์ พิลออฟมาส์ก 10 ก.		8859097200679	/v2/product/the-original-fresh-milk-peel-off-mask-10g.89418
+100143	เอ็กเซเตอร์ ถุงเจลประคบเย็น-ร้อน พร้อมถุงผ้า	180	8852713251185	/v2/product/exeter-hot-cold-therapy-gel-pack-with-fabric-bag.100143
+1643088	แบลคมอร์ส ผลิตภัณฑ์เสริมอาหาร ไบโอ แมกนีเซียม แอดวานซ์ ดี 3 50 เม็ด		0000093564755	/v2/product/blackmores-bio-magnesium-advance-d3-50-tablets.1643088
+1696967	โป๊ยเซียน ยาดม 1.7 ซีซี คละสี	25	8851447010006	/v2/product/poysian-nasal-inhaler-1-7-cc-assorted-colors-8851447010006.1696967
+1697071	ไทลินอล ยาเม็ดบรรเทาปวด ลดไข้ 500 มิลลิกรัม แผง 10 เม็ด		8850007850229	/v2/product/tylenol-pain-reliever-fever-reducer-500-mg-10-tablets-8850007850229.1697071
+1697072	ตราเสือดาว ยาแก้ไอน้ำดำ 60 ซีซี.		8853042000109	/v2/product/leopard-brown-mixture-60-cc.1697072
+2454516	ไฟโตแคร์ ยาอมมะแว้งแก้ไอ 20 เม็ด		8853433000022	/v2/product/phytocare-ma-waeng-lozenge-20-tablets.2454516
+2462245	กาวิสคอน ดับเบิ้ล แอคชั่น รสมินต์ 10 มล.		8850360035622	/v2/product/gaviscon-double-action-mint-flavour-10-ml.2462245
+2463519	ตะขาบ 5 ตัว ยาอมแก้ไอ รสสมุนไพร 3 ก.		8852761000063	/v2/product/5-takabb-anti-cough-pill-herbal-flavour-3-g.2463519
+2463520	อีโน ฟรุตซ้อลต์ ยาผงฟู่ลดกรด บรรเทาอาการท้องอืดท้องเฟ้อ รสส้ม 4.3 ก.		8850615100129	/v2/product/eno-sodium-cabonate-anhydrous-orange-flavoured-4-3-g.2463520
+2463531	อีโน ฟรุตซ้อลต์ ยาผงฟู่ลดกรด บรรเทาอาการท้องอืดท้องเฟ้อ รสมะนาว 4.3 ก.		8850615100150	/v2/product/eno-sodium-cabonate-anhydrous-lemon-flavoured-4-3-g.2463531
+2463559	แซม-บัค ยาหม่องขี้ผึ้ง เอชอาร์ 8 ก.		8850172242010	/v2/product/zam-buk-ointment-hr-8-g.2463559
+2463561	บีเอ็ลฮั้ว ยาเม็ดแก้แพ้ ลดน้ำมูก คลอร์เฟนิรามีน 10 เม็ด		8852914101401	/v2/product/blhua-chlorpheniramine-maleate-tablets-10-capsules.2463561
+2463569	รถพยาบาล ผ้าก็อซ 3x3 นิ้ว 8 แผ่น		8850185001475	/v2/product/ambulance-gauze-pad-3x3-8-pads-8850185001475.2463569
+2945258	เซนกะ คลีนซิ่ง เพอร์เฟกต์ วิป โฟมล้างหน้า 120 ก.		4550516474568	/v2/product/senka-perfect-whip-cleansing-foam-120-g.2945258
+4605708	โดนัทท์ แพลนท์ โปรตีน เครื่องดื่มโปรตีนจากถั่วลันเตา, ถั่วเหลืองและอัลมอนต์ผสมมัลติวิตามิน 5 ซอง	189	8858934706305	/v2/product/donutt-plant-protein-pea-protein-soy-protein-and-almond-protein-beverage-powder-with-multivitamin-5-sachet.4605708
+7190375	แมนโด อาหารเสริมสำหรับผู้ชาย 1 แคปซูล		8859760204102	/v2/product/mando-dietary-supplement-product-1-capsule.7190375
+7348886	เทสซีแลป ชุดตรวจโควิด-19 แบบ 2in1		8859237202136	/v2/product/testsealabs-atk-2in1-covid-19-set.7348886
+8140977	อินเตอร์ฟาร์มา ผลิตภัณฑ์เสริมอาหาร โปรแบค ไบโอแอคทีฟ 2 แคปซูล		8858922702074	/v2/product/interpharma-probac-bioactive-capsule-dietary-supplement-product-2-capsule.8140977
+10179408	ไมด้า สบู่ สูตรซัลเฟอร์ 2.5% ทำความสะอาดผิวหน้าและผิวกาย 30 ก.		8856513013608	/v2/product/myda-soap-30-g.10179408
+10184227	ต้นโพธิ์ ยาน้ำมันสีเขียว 5 ซีซี		8859180050204	/v2/product/tonphor-medicate-green-oil-rup-5-cc.10184227
+10184243	บีเอ็ลฮั้ว ยาแก้ท้องเสียผงน้ำตาลเกลือแร่ 5.5 ก. x 5 ซอง		8852914302310	/v2/product/blhua-x-l-oreda-ors-powder-5-5-g-x-5-units.10184243
+10228213	รถพยาบาล สำลีแผ่นรีดข้าง 100 แผ่น		8850185002649	/v2/product/ambulance-cotton-puff-100-pcs.10228213
+12074111	แฮนดี้เฮิร์บ ไฟเบอร์โฟลว์กัมมี่ รสมะขามเปรี้ยว 22 ก.	40	8856082005998	/v2/product/handy-herb-fiber-flow-tamarind-22-g.12074111

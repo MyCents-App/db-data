@@ -1,0 +1,32 @@
+150	มาม่า บะหมี่กึ่งสำเร็จรูป รสหมูสับ 60 ก. แพ็ค 10	65	8850987101199	/v2/product/mama-instant-noodles-pork-flavor-60-g-pack-10.150
+169	ตราฉัตร ข้าวหอมมะลิใหม่ 100% 5 กก.	250	8850187000056	/v2/product/chat-jasmin-rice-5-kg.169
+224	หยก น้ำมันปาล์ม 1 ล.	52	8850581111044	/v2/product/yok-palm-olein-1-l.224
+226	กุ๊ก น้ำมันพืช (น้ำมันถั่วเหลือง) 1 ล.	66	8850180010045	/v2/product/cook-soybean-oil-1-liter.226
+560	วังขนาย น้ำตาลทรายขาว 1 กก.	26	8850456100326	/v2/product/wangkanai-sugar-white-color-1-kg.560
+562	มิตรผล น้ำตาลทรายขาวบริสุทธิ์ 1 กก.		8850256100106	/v2/product/mitrphol-sugar-white-color-1-kg.562
+620	ไวไว บะหมี่กึ่งสำเร็จรูป สูตรดั้งเดิม 57 ก. แพ็ค 10	62	8850100101211	/v2/product/wai-wai-instant-noodles-original-57-g-pack-10.620
+623	มาม่า บะหมี่กึ่งสำเร็จรูป รสต้มยำกุ้ง 55 ก. แพ็ค 10		8850987101205	/v2/product/mama-instant-noodles-tom-yum-kung-flavor-55-g-pack-10-8850987101205.623
+690	ตราฉัตร ข้าวหอมผสม 5 กก.	159	8850187000018	/v2/product/royal-umbrella-jasmine-rice-70-white-rice-30-5-kg.690
+705	ข้าวเบญจรงค์ ข้าวหอมมะลิ 100% 5 กก.	243	8851702199989	/v2/product/banjarong-jasmine-rice-5-gg.705
+706	มรกต น้ำมันปาล์ม 1 ล.	52	8850154000041	/v2/product/morakot-palm-olein-1-l.706
+711	องุ่น น้ำมันถั่วเหลือง 1 ล.	66	8850210000039	/v2/product/angoon-brand-100-refined-soybean-oil-1-l.711
+741	แสนดี ข้าวขาวคัดพิเศษ 100% 5 กก.	155	8851042220053	/v2/product/sandee-thai-white-rice-100-5-kg.741
+759	มรกต น้ำมันถั่วเหลือง 1 ล.	66	8850154051043	/v2/product/morakot-100-soybean-oil-1-l.759
+766	ทับทิม น้ำมันพืช (น้ำมันปาล์ม) 1 ล.	50	8858776300259	/v2/product/tubtim-palm-olein-1-l.766
+839	ไวไว บะหมี่กึ่งสำเร็จรูป รสหอยลายผัดฉ่า 60 ก. แพ็ค 10	62	8850100005304	/v2/product/wai-wai-instant-noodles-60-g-pack-10.839
+857	พนมรุ้ง ข้าวขาวหอมมะลิ 100% 5 กก.	173	8854158840009	/v2/product/phanomrung-jusmin-rice-th-ng-kul-vegetation-5-kgs.857
+1826	คนอร์ ซุปรสหมูก้อนกึ่งสำเร็จรูป 120 ก.		8850144206590	/v2/product/knorr-pork-bouillon-cubes-120-g.1826
+18138	แม่ครัว ซอสหอยนางรม 600 มล.	53	8850038400035	/v2/product/maekrua-oyster-sauce-600-ml.18138
+18481	หยก น้ำมันถั่วเหลืองผ่านกรรมวิธี 1 ล.	66	8850581111709	/v2/product/yok-refined-soybean-oil-1-ltr-8850581111709.18481
+19597	คิง น้ำมันรำข้าว 100% โอรีซานอล 10,000 ppm 1 ล.	77	8850282111015	/v2/product/king-100-rice-oil-size-1-l.19597
+54779	คริสตอลลา น้ำตาลทรายขาว 1 กก.	26	8857122281174	/v2/product/cristalla-original-white-sugar-1-kg.54779
+64111	ข้าวเบญจรงค์ ข้าวหอม 100% 5 กก.	152	8851702196100	/v2/product/benjarong-rice-thai-fragrant-rice-100-5-kg.64111
+85478	ไทยวงศ์ทอง ข้าวขาวหอมมะลิ 5 กก.	235	8858868803194	/v2/product/thaiwongthong-hom-mali-rice-5-kg.85478
+89842	บิ๊กซี แฮปปี้ ไพรซ์ โปร น้ำมันปาล์มโอเลอิน 1 ล.	50	8858776301607	/v2/product/big-c-happy-price-pro-refined-palm-olein-from-pericarp-1-l.89842
+91704	มาม่า บะหมี่กึ่งสำเร็จรูป รสต้มยำกุ้งน้ำข้น 55 ก. แพ็ค 10	65	8850987142444	/v2/product/mama-instant-noodles-shrimp-creamy-tom-yum-flavor-55g-pack-10.91704
+100111	ไทยวงศ์ทอง ข้าวหอมผสม 5 กก.	155	8858868803576	/v2/product/thaiwongthong-mixed-fragrant-rice-5-kg.100111
+3092936	ไก่แจ้ ข้าวหอมมะลิ 100% 5 กก.		8858901605181	/v2/product/kaijae-hom-mali-rice-100-5-kg.3092936
+5526086	ไทยวงศ์ทอง ข้าวขาวคัดพิเศษ 5 กก.	100	8858868804054	/v2/product/thaiwongthong-sorted-white-rice-5-kg.5526086
+7431917	ข้าวแสนดี ข้าวหอมมะลิ 100% 5 กก.	165	8851042001058	/v2/product/sandee-rice-jasmine-rice-100-5-kg.7431917
+11691798	ไทยวงศ์ทอง ข้าวหอมผสมคุณภาพ 5 กก.		8858868804801	/v2/product/thaiwongthong-fragrant-rice-5-kg.11691798
+13024596	ปิ่นเงิน ข้าวหอมมะลิแท้ 100% ขนาด 1 กก.		8852943003097	/v2/product/pinnguen-hom-mali-rice-100-1-kg.13024596

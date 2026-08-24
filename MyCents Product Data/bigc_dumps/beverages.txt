@@ -1,0 +1,34 @@
+117	เนสท์เล่ เพียวไลฟ์ น้ำดื่มขวดเล็ก 330 มล. แพ็ค 12		8850127063929	/v2/product/nestl-pure-life-drinking-water-330-ml-pack-12.117
+119	มองต์เฟลอ น้ำแร่ 500 มล. แพ็ค 12	131	8851530113027	/v2/product/mont-fleur-mineral-water-500-ml-pack-12.119
+121	มองต์เฟลอ น้ำดื่มน้ำแร่ธรรมชาติ 1.5 ล. แพ็ค 6	131	8851530133063	/v2/product/mont-fleur-mineral-water-1-5-liters-pack-6.121
+123	เพอร์ร่า น้ำแร่ธรรมชาติ 100% 600 มล. แพ็ค 12		8850999001456	/v2/product/purra-mineral-water-600-ml-pack-12.123
+568	เป๊ปซี่ เครื่องดื่มอัดลม 1.45 ล.		8858998581061	/v2/product/pepsi-carbonated-beverage-1-45-liter.568
+569	เนสกาแฟ เบลนด์ แอนด์ บรู ริช อโรมา กาแฟปรุงสำเร็จ 17 ก. แพ็ค 27	126	8850127004397	/v2/product/nescafe-instant-coffee-3-in-1-rich-aroma-523-8-g.569
+586	สิงห์ น้ำดื่ม 600 มล. แพ็ค 12		8850999321028	/v2/product/singha-drinking-water-500-ml-pack-12.586
+588	สิงห์ น้ำดื่มขวดเล็ก 330 มล. แพ็ค 12		8850999002675	/v2/product/singha-drinking-water-330-ml-pack-12.588
+591	แฟนต้า น้ำอัดลม น้ำแดง 1.5 ล.	32	8851959143179	/v2/product/fanta-strawberry-flavored-soft-drink-1-5-l-8851959143179.591
+676	น้ำทิพย์ น้ำดื่ม 1.5 ล. แพ็ค 6 ขวด	59	8851959643716	/v2/product/namthip-drinking-water-1-5-l-6-bottles-8851959643716.676
+704	โค้ก น้ำอัดลม รสออริจินัล สูตรน้ำตาลน้อยกว่า 1.5 ล.	32	8851959143018	/v2/product/coke-original-less-sugar-soft-drink-1-5-l-8851959143018.704
+708	เฮลซ์บลูบอย น้ำหวานเข้มข้น กลิ่นสละ 710 มล.		8850423000093	/v2/product/hale-s-blue-boy-sweet-syrup-zalacca-flavoured-710-cc.708
+743	เนสท์เล่ เพียวไลฟ์ น้ำดื่ม 1.5 ล. แพ็ค 6		8850124003843	/v2/product/pure-life-drinking-water-drinking-water-nestle-pure-life-blue-color-1-5-l-pack-6.743
+744	สิงห์ น้ำดื่ม 1.5 ล. แพ็ค 6		8850999320021	/v2/product/sigha-water-1-5-l-pack-6.744
+745	เนสท์เล่ เพียวไลฟ์ น้ำดื่ม 600 มล. แพ็ค 12		8850124003874	/v2/product/pure-life-drinking-water-drinking-water-nestle-pure-life-blue-color-0-6-l-pack-12.745
+751	แฟนต้า น้ำอัดลม น้ำเขียว 1.5 ล.	32	8851959143186	/v2/product/fanta-mixed-fruit-flavored-soft-drink-1-5-l-8851959143186.751
+753	แฟนต้า น้ำอัดลม น้ำส้ม 1.5 ล.	32	8851959143162	/v2/product/fanta-orange-flavored-soft-drink-1-5-l-8851959143162.753
+2860	เพอร์ร่า น้ำแร่ธรรมชาติ 100% 1500 มล. แพ็ค 6		8850999001470	/v2/product/purra-mineral-water-1-500-ml-pack-6.2860
+5730	คริสตัล น้ำดื่ม 350 มล. แพ็ค 12		8851952150808	/v2/product/crystal-dring-water-350-ml.5730
+13188	คริสตัล น้ำดื่ม 1500 มล. แพ็ค 6		8851952350796	/v2/product/crystal-drinking-water-1500-ml-pack-6.13188
+13189	คริสตัล น้ำดื่ม 600 มล. แพ็ค 12		8851952350789	/v2/product/crystal-drinking-water-600-ml-pack-12.13189
+13316	มิเนเร่ น้ำดื่ม น้ำแร่ธรรมชาติ 100% 1.5 ล. แพ็ค 8		8850011100303	/v2/product/minere-mineral-water-1500-ml-pack-6.13316
+13407	น้ำทิพย์ น้ำดื่ม 550 มล. 12 ขวด	59	8851959439715	/v2/product/namthip-drinkingwater-550-mlpack-12-8851959439715.13407
+13624	เป๊ปซี่ น้ำอัดลม 1.95 ล.	41	8858998581214	/v2/product/pepsi-soft-drink-1-95-l.13624
+34081	ทชิโบ โกลด์ ซีเลคชั่น กาแฟสำเร็จรูป 75 ก.		4046234821000	/v2/product/tchibo-gold-selection-instant-coffee-75-g.34081
+34790	เพอร์ร่า น้ำแร่ 750 มล. แพ็ค 12		8850999005690	/v2/product/purra-mineral-water-750-ml-pack-of-12.34790
+50810	แบรนด์ เครื่องดื่มรังนกแท้สำเร็จรูป สูตรคลาสสิก ผสมน้ำตาลกรวด 42 มล. แพ็ค 6	545	8852001109747	/v2/product/brands-classic-bird-s-nest-beverage-with-rock-sugar-42-ml-pack-6.50810
+60560	โค้ก น้ำอัดลม รสออริจินัล สูตรน้ำตาลน้อยกว่า 1.95 ล.	41	8851959129012	/v2/product/coke-original-less-sugar-soft-drink-1-95-l-8851959129012.60560
+81553	สิงห์ เครื่องดื่มมะนาวโซดา 330 มล. x 6 ชิ้น		8850999016870	/v2/product/singha-lemon-soda-330-ml-pack-6.81553
+89398	บิ๊กซี แฮปปี้ ไพรซ์ โปร น้ำดื่ม 600 มล. แพ็ค 12	44	8854641002785	/v2/product/big-c-happy-price-pro-drinking-water-600-ml-pack-12.89398
+89400	บิ๊กซี แฮปปี้ ไพรซ์ โปร น้ำดื่ม 1500 มล. แพ็ค 6	44	8854641002792	/v2/product/big-c-happy-price-pro-drinking-water-1500-ml-pack-6.89400
+984888	สิงห์ แดงเลมอนโซดา 330 มล. x 5+1 ชิ้น		8850999019161	/v2/product/singha-red-lemon-soda-330-ml-pack-5-1.984888
+11455272	โค้ก น้ำอัดลม สูตรน้ำตาลน้อย 2.5 ล.	47	8851959004586	/v2/product/coca-cola-original-taste-less-sugar-2-5l.11455272
+14021043	โค้ก น้ำอัดลม ซีโร่ ซีโร่ 325 มล.		8851959005446	/v2/product/coca-cola-coke-zero-zero-325-ml.14021043

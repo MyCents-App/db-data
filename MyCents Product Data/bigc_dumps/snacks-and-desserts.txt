@@ -1,0 +1,34 @@
+183	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก รสมันฝรั่งแท้ 69 ก.		8850718801121	/v2/product/lays-rock-ridged-potato-chips-original-flavor-69-g.183
+187	คอนเน่ ขนมข้าวโพดกรอบ รสเข้มข้น 12 ก. แพ็ค 12		8851727903011	/v2/product/cornae-crispy-corn-chips-original-flavor-12-g-pack-12.187
+191	ทาโร ปลาสวรรค์ รสเข้มข้น 5 ก. x 12 ชิ้น	50	8852044150225	/v2/product/taro-snack-spicy-flavor-5-g-pack-12.191
+196	ปาร์ตี้ ขนมอบกรอบเคลือบเนยคาราเมล 12 ก. แพ็ค 12	50	8851004101604	/v2/product/party-caramel-coated-sweet-potato-snack-12-g-pack-12.196
+200	แคมปัส ขนมอบกรอบ เคลือบรสช็อกโกแลต 12 ก. แพ็ค 12	49.5	8851004203605	/v2/product/campus-chocolate-coated-yam-chips-12-g-12-pcs.200
+221	เบง เบง เวเฟอร์สอดไส้ครีมเคลือบคาราเมลช็อกโกแลตและข้าวพอง 20 ก. แพ็ค 12	48	8850580200060	/v2/product/beng-beng-wafers-coated-with-caramel-crispy-rice-and-chocolate-20-g-pack-12.221
+595	ยูโร่ พัฟเค้กสอดไส้ครีมคัสตาร์ด 204 ก.	60	8850425002927	/v2/product/euro-custard-cake-204-g.595
+600	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสมันฝรั่งแท้ 13 ก. แพ็ค 12	53	8850718701155	/v2/product/lay-s-potato-chip-13-g-pack-12.600
+603	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก รสมันฝรั่งแท้ 13 ก. แพ็ค 12	53	8850718701063	/v2/product/lay-s-potato-chip-original-13-g-pack-12.603
+651	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสโนริสาหร่าย 12 ก. แพ็ค 12	53	8850718701872	/v2/product/lays-potato-chips-nori-seaweed-flavor-12-g-pack-12.651
+920	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสมันฝรั่งแท้ 69 ก.		8850718801213	/v2/product/lays-classic-potato-chips-original-flavor-69-g.920
+924	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสโนริสาหร่าย 69 ก.		8850718801893	/v2/product/lays-classic-potato-chips-nori-seaweed-flavor-69-g.924
+925	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก กลิ่นเอ็กซ์ตร้าบาร์บีคิว 69 ก.		8850718801138	/v2/product/lays-rock-ridged-potato-chips-extra-barbeque-flavor-69-g.925
+1013	สแน็คแจ็ค ขนมถั่วลันเตาอบกรอบ 15 ก. แพ็ค 12	48	8852052420105	/v2/product/snack-jack-green-pea-snack-15-g-pack-12.1013
+1014	เทสโต มันฝรั่งแท้ทอดกรอบชนิดแผ่นหยัก รสปูผัดผงกะหรี่ 11 ก. แพ็ค 12	50	8851004406600	/v2/product/tasto-ridge-cut-potato-chips-crab-curry-flavor-11-g-pack-12.1014
+1024	เทสโต มันฝรั่งแท้ทอดกรอบชนิดแผ่นเรียบ รสสาหร่ายญี่ปุ่น 11 ก. แพ็ค 12	50	8851004417606	/v2/product/tasto-potato-chips-japanese-seaweed-flavor-11-g-pack-12.1024
+1025	แจ็กซ์ มันฝรั่งแท่งทอดกรอบ พร้อมซอสมะเขือเทศ 12 ก. แพ็ค 12	49	8851016120693	/v2/product/jaxx-potato-chip-tomato-sauce-12-g-pack-12.1025
+1376	โอรีโอ ดับเบิลสตัฟ คุกกี้แซนวิชรสช็อกโกแลตสอดไส้ครีมกลิ่นวานิลลา 119.1 ก.		4893049130007	/v2/product/oreo-double-stuf-119-1-g-4893049130007.1376
+1377	โอรีโอ คุกกี้แซนวิชรสช็อกโกแลต สอดไส้ครีมวานิลลา 110.4 ก.		8992760221028	/v2/product/oreo-sandwich-cookies-with-vanilla-flavored-cream-110-4-g.1377
+2461	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสซาวครีมและหัวหอม 69 ก.		8850718801237	/v2/product/lays-crispy-potato-flat-sheets-sour-cream-and-onion-flavour-69-g.2461
+2471	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก รสหมึกย่างฮอตชิลลี่ 69 ก.		8850718803576	/v2/product/lays-rock-ridged-potato-chips-hot-chili-squid-flavor-69-g.2471
+2666	ริทซ์ แครกเกอร์ ออริจินัล 300 ก.	69	8992760211036	/v2/product/ritz-cracker-300-g.2666
+2750	ปีโป้ ขนมเยลลี่รวมรสผลไม้ (คาราจีแนน) 587.5 ก.	35	8850425000060	/v2/product/pipo-carageenan-jelly-assorted-fruit-juice-587-5-g.2750
+12389	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก รสหมึกย่างฮอตชิลลี่ 12 ก. แพ็ค 12	53	8850718703555	/v2/product/lays-rock-squeed-grill-hot-chili-12-g-p12.12389
+19349	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก กลิ่นเอ็กซ์ตร้า บาร์บีคิว 12 ก. แพ็ค 12	53	8850718701070	/v2/product/lays-rock-ridged-potato-chips-extra-barbecue-flavor-12-g-pack-12.19349
+54565	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสเมี่ยงคำครบรส 11 ก. แพ็ค 12	53	8850718707676	/v2/product/lays-classic-potato-chips-miengkam-krobros-flavor-11-g-pack-12.54565
+65378	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสมันฝรั่งแท้ 105 ก.		8850718814114	/v2/product/lays-potato-chips-original-flavor-105-g.65378
+1952794	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก รสมันฝรั่งแท้ 48 ก. x 6 ชิ้น	103	8850718714902	/v2/product/lays-rock-ridged-potato-chips-original-flavor-48-g-pack-6.1952794
+1952796	เลย์ มันฝรั่งแท้ทอดกรอบแผ่นเรียบ รสโนริสาหร่าย 48 ก. x 6 ชิ้น	103	8850718714926	/v2/product/lays-classic-potato-chips-nori-seaweed-flavor-48-g-pack-6.1952796
+1952797	เลย์ ร็อค มันฝรั่งแท้ทอดกรอบแผ่นหยัก กลิ่นเอ็กซ์ตร้า บาร์บีคิว 48 ก. x 6 ชิ้น	103	8850718714933	/v2/product/lays-rock-ridged-potato-chips-extra-barbecue-flavor-48-g-pack-6.1952797
+4093524	เถ้าแก่น้อย สาหร่ายทอดปรุงรส แผ่นใหญ่ รสคลาสสิก 3.2 ก. x 12 ชิ้น	53	8857107232009	/v2/product/taokaenoi-seaweed-snack-big-sheet-original-3-2-g-pack-12.4093524
+5525969	โลตัส บิสคอฟ คาราเมลไลซ์ บิสกิต 125 ก.	39	5410126006049	/v2/product/lotus-biscoff-caramelised-biscuit-125-g.5525969
+5799572	โกช็อคโก เวเฟอร์โรลทวิน 24 ก. x 12 ซอง		8996001353424	/v2/product/go-choco-wafer-rollz-twin-24-g-x-12-pcs.5799572
+13715230	แจ็ค แอนด์ จิล ชิกกี้ ขนมทอดกรอบ รูปน่องไก่ รสไก่ทอดซอสเกาหลี 65 ก.		8850309228535	/v2/product/jack-n-jill-chikki-crispy-drumstick-snack-korean-fried-chicken-flavour-65-g.13715230
