@@ -1,0 +1,1250 @@
+[
+  {
+    "name_th": "คิวมินซี ขมิ้นชันสกัด 150 มล. (แพ็ก 6 ขวด)",
+    "name_en": "Qminc turmeric extract drink 150ml (6-pack)",
+    "brand": "คิวมินซี",
+    "category": "Food & Dining",
+    "price_thb": 265,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เนสกาแฟ 3in1 เบลนด์แอนด์บรู สูตรน้ำตาลน้อย 135 กรัม",
+    "name_en": "Nescafe 3in1 Blend & Brew less-sugar 135g",
+    "brand": "Nescafe",
+    "category": "Food & Dining",
+    "price_thb": 382,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เนสกาแฟ เรดคัพ ถุง 40 กรัม",
+    "name_en": "Nescafe Red Cup instant coffee bag 40g",
+    "brand": "Nescafe",
+    "category": "Food & Dining",
+    "price_thb": 228,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เนสกาแฟ เรดคัพ กล่อง 360 กรัม",
+    "name_en": "Nescafe Red Cup instant coffee box 360g",
+    "brand": "Nescafe",
+    "category": "Food & Dining",
+    "price_thb": 289,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เนสกาแฟ เอสเปรสโซ 170 มล. (แพ็ก 30 กระป๋อง)",
+    "name_en": "Nescafe Espresso canned coffee 170ml (30-pack)",
+    "brand": "Nescafe",
+    "category": "Food & Dining",
+    "price_thb": 419,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มอคโคน่า ทรีโอ 3in1 เอสเปรสโซ่ 1580 กรัม",
+    "name_en": "Moccona Trio 3in1 Espresso 1580g",
+    "brand": "Moccona",
+    "category": "Food & Dining",
+    "price_thb": 423,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มอคโคน่า ซีเล็ค กาแฟสำเร็จรูป 70 กรัม (แพ็ก 3 ชิ้น)",
+    "name_en": "Moccona Select instant coffee 70g (3-pack)",
+    "brand": "Moccona",
+    "category": "Food & Dining",
+    "price_thb": 192,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เบอร์ดี้ โรบัสต้า 170 มล. (ยกลัง 30 กระป๋อง)",
+    "name_en": "Birdy Robusta canned coffee 170ml (case of 30)",
+    "brand": "Birdy",
+    "category": "Food & Dining",
+    "price_thb": 418,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เบอร์ดี้ แบล็ค สูตรน้ำตาลน้อย 170 มล.",
+    "name_en": "Birdy Black less-sugar canned coffee 170ml",
+    "brand": "Birdy",
+    "category": "Food & Dining",
+    "price_thb": 418,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โอวัลติน 3in1 ออริจินอล 360 กรัม",
+    "name_en": "Ovaltine 3in1 Original 360g",
+    "brand": "Ovaltine",
+    "category": "Food & Dining",
+    "price_thb": 303,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ไมโล",
+    "name_en": "Milo malt drink",
+    "brand": "ไมโล",
+    "category": "Food & Dining",
+    "price_thb": null,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำดื่มสิงห์ 1500 มล. (แพ็ก 6 ขวด)",
+    "name_en": "Singha drinking water 1500ml (6-pack)",
+    "brand": "สิงห์",
+    "category": "Food & Dining",
+    "price_thb": 99,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำดื่มสิงห์ 600 มล. (แพ็ก 12 ขวด)",
+    "name_en": "Singha drinking water 600ml (12-pack)",
+    "brand": "สิงห์",
+    "category": "Food & Dining",
+    "price_thb": 128,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โซดาสิงห์ 325 มล. (แพ็ก 24 ขวด)",
+    "name_en": "Singha soda 325ml (24-pack)",
+    "brand": "สิงห์",
+    "category": "Food & Dining",
+    "price_thb": 195,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำดื่มเซเว่นซีเล็ค 600 มล. (แพ็ก 12 ขวด)",
+    "name_en": "7-Select drinking water 600ml (12-pack)",
+    "brand": "เซเว่นซีเล็ค",
+    "category": "Food & Dining",
+    "price_thb": 116,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำดื่มคริสตัล 600 มล. (แพ็ก 12 ขวด)",
+    "name_en": "Crystal drinking water 600ml (12-pack)",
+    "brand": "คริสตัล",
+    "category": "Food & Dining",
+    "price_thb": 118,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำดื่มเนสท์เล่เพียวไลฟ์ 600 มล. (แพ็ก 12 ขวด)",
+    "name_en": "Nestle Pure Life drinking water 600ml (12-pack)",
+    "brand": "Nestle",
+    "category": "Food & Dining",
+    "price_thb": 128,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำแร่ออลสปริง 600 มล. แพ็ก 12 ขวด",
+    "name_en": "AllSpring mineral water 600ml (12-pack)",
+    "brand": "ออลสปริง",
+    "category": "Food & Dining",
+    "price_thb": 103,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "น้ำแร่เพอร์ร่า 1500 มล. (แพ็ก 6 ขวด)",
+    "name_en": "Purra mineral water 1500ml (6-pack)",
+    "brand": "Purra",
+    "category": "Food & Dining",
+    "price_thb": 175,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "คาราบาวแดง 150 มล. (แพ็ก 10 ขวด)",
+    "name_en": "Carabao Red energy drink 150ml (10-pack)",
+    "brand": "คาราบาว",
+    "category": "Food & Dining",
+    "price_thb": 179,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "สปอนเซอร์ ออริจินัล 250 มล. (ยกลัง 24 ขวด)",
+    "name_en": "Sponsor Original sports drink 250ml (case of 24)",
+    "brand": "สปอนเซอร์",
+    "category": "Food & Dining",
+    "price_thb": 256,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เรดบูล",
+    "name_en": "Red Bull energy drink",
+    "brand": "เรดบูล",
+    "category": "Food & Dining",
+    "price_thb": null,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อิชิตันกรีนที น้ำผึ้งมะนาว 280 มล. (แพ็ก 6 ขวด)",
+    "name_en": "Ichitan Green Tea honey-lemon 280ml (6-pack)",
+    "brand": "Ichitan",
+    "category": "Food & Dining",
+    "price_thb": 104,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อิชิตันกรีนที องุ่นเคียวโฮ 280 มล. (แพ็ก 6 ขวด)",
+    "name_en": "Ichitan Green Tea Kyoho grape 280ml (6-pack)",
+    "brand": "Ichitan",
+    "category": "Food & Dining",
+    "price_thb": 104,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เซียโล่ ลิ้นจี่ 600 มล. (แพ็ก 12 ขวด)",
+    "name_en": "Cielo lychee drink 600ml (12-pack)",
+    "brand": "CIELO",
+    "category": "Food & Dining",
+    "price_thb": 159,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เซียโล่ แอปเปิ้ล 600 มล. (แพ็ก 12 ขวด)",
+    "name_en": "Cielo apple drink 600ml (12-pack)",
+    "brand": "CIELO",
+    "category": "Food & Dining",
+    "price_thb": 159,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เป๊ปซี่ 1.95 ลิตร (แพ็ก 6 ขวด)",
+    "name_en": "Pepsi 1.95L (6-pack)",
+    "brand": "Pepsi",
+    "category": "Food & Dining",
+    "price_thb": 231,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "บิวติดริ้งคอลลาสกิน 360 มล. (ยกลัง 24 ขวด)",
+    "name_en": "Beauti Drink Colla Skin 360ml (case of 24)",
+    "brand": "Sappe",
+    "category": "Food & Dining",
+    "price_thb": 369,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โฟร์โมสต์ โอเมก้า 369 นมยูเอชที รสจืด 180 มล.",
+    "name_en": "Foremost Omega 369 UHT plain milk 180ml",
+    "brand": "Foremost",
+    "category": "Food & Dining",
+    "price_thb": 349,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ไทย-เดนมาร์ค นมUHT รสจืด 180 มล. (ยกลัง 36 กล่อง)",
+    "name_en": "Thai-Denmark UHT plain milk 180ml (case of 36)",
+    "brand": "ไทย-เดนมาร์ค",
+    "category": "Food & Dining",
+    "price_thb": 371,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ดีน่า นมถั่วเหลืองUHT ไฮโปรตีน 230 มล.",
+    "name_en": "DNA soy milk UHT hi-protein 230ml",
+    "brand": "DNA",
+    "category": "Food & Dining",
+    "price_thb": 432,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "คาร์เนชั่น ครีมเทียมข้นหวาน 2 กิโลกรัม",
+    "name_en": "Carnation sweetened creamer 2kg",
+    "brand": "คาร์เนชั่น",
+    "category": "Food & Dining",
+    "price_thb": 129,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มิตรผล น้ำตาลทรายขาวบริสุทธิ์ 1 กิโลกรัม",
+    "name_en": "Mitr Phol refined white sugar 1kg",
+    "brand": "มิตรผล",
+    "category": "Food & Dining",
+    "price_thb": 675,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ษฎา น้ำตาลทรายขาวบริสุทธิ์ 1 กิโลกรัม",
+    "name_en": "Sada refined white sugar 1kg",
+    "brand": "ษฎา",
+    "category": "Food & Dining",
+    "price_thb": 54,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "แสนดี ข้าวขาวหอมมะลิ 100% 5 กิโลกรัม",
+    "name_en": "Saen Dee jasmine white rice 100% 5kg",
+    "brand": "แสนดี",
+    "category": "Food & Dining",
+    "price_thb": 195,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ฉัตร ข้าวหอมมะลิใหม่ 100% 5 กิโลกรัม",
+    "name_en": "Chatra new-crop jasmine rice 100% 5kg",
+    "brand": "ฉัตร",
+    "category": "Food & Dining",
+    "price_thb": 245,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "กุ๊ก น้ำมันถั่วเหลือง 1 ลิตร",
+    "name_en": "Cook soybean oil 1L",
+    "brand": "กุ๊ก",
+    "category": "Food & Dining",
+    "price_thb": 104,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โอก้า น้ำมันปาล์ม 1 ลิตร",
+    "name_en": "Oka palm oil 1L",
+    "brand": "โอก้า",
+    "category": "Food & Dining",
+    "price_thb": 98,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อายิโนะโมะโต๊ะ ผงชูรส 1 กิโลกรัม",
+    "name_en": "Ajinomoto MSG seasoning 1kg",
+    "brand": "อายิโนะโมะโต๊ะ",
+    "category": "Food & Dining",
+    "price_thb": 226,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "รสดี ซุปผงรสหมู 800 กรัม",
+    "name_en": "Rosdee pork stock seasoning powder 800g",
+    "brand": "รสดี",
+    "category": "Food & Dining",
+    "price_thb": 98,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ทิพรส น้ำปลาแท้ 700 มล.",
+    "name_en": "Tipparos fish sauce 700ml",
+    "brand": "ทิพรส",
+    "category": "Food & Dining",
+    "price_thb": 63,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เด็กสมบูรณ์ ซีอิ๊วขาวฉลากแดง 700 มล.",
+    "name_en": "Dek Som Boon light soy sauce (red label) 700ml",
+    "brand": "เด็กสมบูรณ์",
+    "category": "Food & Dining",
+    "price_thb": 50,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เด็กสมบูรณ์ ซีอิ๊วดำฉลากส้ม 940 กรัม",
+    "name_en": "Dek Som Boon black soy sauce (orange label) 940g",
+    "brand": "เด็กสมบูรณ์",
+    "category": "Food & Dining",
+    "price_thb": 58,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "แม่ครัว ซอสหอยนางรม 600 มล.",
+    "name_en": "Maekrua oyster sauce 600ml",
+    "brand": "แม่ครัว",
+    "category": "Food & Dining",
+    "price_thb": 106,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ภูเขาทอง ซอสปรุงรสฝาเขียว 1 ลิตร",
+    "name_en": "Golden Mountain seasoning sauce (green cap) 1L",
+    "brand": "ภูเขาทอง",
+    "category": "Food & Dining",
+    "price_thb": 112,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เฮลซ์บลูบอย น้ำหวานเข้มข้นกลิ่นสละ 710 มล.",
+    "name_en": "Hale's Blue Boy salak syrup 710ml",
+    "brand": "เฮลซ์บลูบอย",
+    "category": "Food & Dining",
+    "price_thb": 138,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มาม่า รสต้มยำกุ้ง 55 กรัม แพ็ก 10 ซอง",
+    "name_en": "Mama tom yum kung instant noodles 55g (10-pack)",
+    "brand": "มาม่า",
+    "category": "Food & Dining",
+    "price_thb": 67,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มาม่าออเรียนทัลคิตเชน รสผัดไข่เค็ม 85 กรัม (แพ็ก 4 ซอง)",
+    "name_en": "Mama Oriental Kitchen salted-egg stir-fry 85g (4-pack)",
+    "brand": "มาม่า",
+    "category": "Food & Dining",
+    "price_thb": 58,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ยำยำช้างน้อย รสข้าวโพด 120 กรัม",
+    "name_en": "Yum Yum Jumbo corn flavor instant noodles 120g",
+    "brand": "ยำยำ",
+    "category": "Food & Dining",
+    "price_thb": 49,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "นิสชินซอง รสไก่เผ็ดเกาหลี 60 กรัม แพ็ก 5 ซอง",
+    "name_en": "Nissin Cup spicy Korean chicken 60g (5-pack)",
+    "brand": "นิสชิน",
+    "category": "Food & Dining",
+    "price_thb": 45,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มังกรคู่บิ๊กคัพ วุ้นเส้นก๋วยเตี๋ยวเรือน้ำตก 75กรัม",
+    "name_en": "Double Dragon Big Cup boat-noodle glass noodles 75g",
+    "brand": "มังกรคู่",
+    "category": "Food & Dining",
+    "price_thb": 175,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เคลล็อกส์ คอร์นเฟลกส์ 500 กรัม",
+    "name_en": "Kellogg's Corn Flakes 500g",
+    "brand": "เคลล็อกส์",
+    "category": "Food & Dining",
+    "price_thb": 145,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ทาโร ปลาสวรรค์รสเข้มข้น 20 กรัม",
+    "name_en": "Taro fish snack rich flavor 20g",
+    "brand": "ทาโร",
+    "category": "Food & Dining",
+    "price_thb": 90,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เลย์คลาสสิค รสมันฝรั่งแท้ 46 กรัม",
+    "name_en": "Lay's Classic original potato chips 46g",
+    "brand": "เลย์",
+    "category": "Food & Dining",
+    "price_thb": 102,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เลย์คลาสสิค รสโนริสาหร่าย 46 กรัม",
+    "name_en": "Lay's Classic nori seaweed 46g",
+    "brand": "เลย์",
+    "category": "Food & Dining",
+    "price_thb": 126,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เลย์สแตคส์ รสมันฝรั่งออริจินัล 42 กรัม (แพ็ก 6 กระป๋อง)",
+    "name_en": "Lay's Stax original 42g (6-pack)",
+    "brand": "เลย์",
+    "category": "Food & Dining",
+    "price_thb": 96,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โดริโทส รสนาโชชีส 50 กรัม",
+    "name_en": "Doritos nacho cheese 50g",
+    "brand": "โดริโทส",
+    "category": "Food & Dining",
+    "price_thb": 114,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ชีโตส รสอเมริกันชีส 64 กรัม",
+    "name_en": "Cheetos American cheese 64g",
+    "brand": "ชีโตส",
+    "category": "Food & Dining",
+    "price_thb": 114,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซันไบทส์ รสออริจินอล 50 กรัม",
+    "name_en": "Sunbites original 50g",
+    "brand": "ซันไบทส์",
+    "category": "Food & Dining",
+    "price_thb": 90,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "พริงเกิลส์ รสซาวครีมและหัวหอม 42 กรัม",
+    "name_en": "Pringles sour cream & onion 42g",
+    "brand": "พริงเกิลส์",
+    "category": "Food & Dining",
+    "price_thb": 160,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ทวิสตี้ ทไวซ์ดาร์คช็อกโกแลต 57 กรัม",
+    "name_en": "Twistko twice dark chocolate 57g",
+    "brand": "ทวิสตี้",
+    "category": "Food & Dining",
+    "price_thb": 114,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เถ้าแก่น้อย สาหร่ายอบ รสออริจินัล 4 กรัม (แพ็ก 6 ชิ้น)",
+    "name_en": "Tao Kae Noi roasted seaweed original 4g (6-pack)",
+    "brand": "เถ้าแก่น้อย",
+    "category": "Food & Dining",
+    "price_thb": 112,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ฮานามิ รสดั้งเดิม 52 กรัม",
+    "name_en": "Hanami original prawn crackers 52g",
+    "brand": "ฮานามิ",
+    "category": "Food & Dining",
+    "price_thb": 70,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ตะวัน รสกุ้งกรอบ 67 กรัม",
+    "name_en": "Tawan crispy prawn snack 67g",
+    "brand": "ตะวัน",
+    "category": "Food & Dining",
+    "price_thb": 240,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ยูโร่ คัสตาร์ดเค้ก 144 กรัม (กล่อง 6 ชิ้น)",
+    "name_en": "Euro custard cake 144g (box of 6)",
+    "brand": "ยูโร่",
+    "category": "Food & Dining",
+    "price_thb": 79,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เบงเบง เวเฟอร์รสช็อกโกแลต 20 กรัม (แพ็ก 12 ชิ้น)",
+    "name_en": "Beng Beng chocolate wafer 20g (12-pack)",
+    "brand": "เบงเบง",
+    "category": "Food & Dining",
+    "price_thb": 54,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "กูลิโกะ แอลฟี่รสช็อกโกแลต 31 กรัม",
+    "name_en": "Glico Alfie chocolate 31g",
+    "brand": "กูลิโกะ",
+    "category": "Food & Dining",
+    "price_thb": 109,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โกริโกะ สาหร่ายแซนวิชรสออริจินอล 30 กรัม (แพ็ก 3 ชิ้น)",
+    "name_en": "Gorico seaweed sandwich snack original 30g (3-pack)",
+    "brand": "โกริโกะ",
+    "category": "Food & Dining",
+    "price_thb": 112,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ฮอลล์ เอ็กซ์เอส ลูกอมชูการ์ฟรี วอเตอร์เมลอน 12 กรัม",
+    "name_en": "Halls XS sugar-free candy watermelon 12g",
+    "brand": "ฮอลล์",
+    "category": "Food & Dining",
+    "price_thb": 174,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ปีโป้ เยลลี่รวมรสผลไม้ 587.5 กรัม",
+    "name_en": "Pipo mixed-fruit jelly 587.5g",
+    "brand": "ปีโป้",
+    "category": "Food & Dining",
+    "price_thb": 68,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เจเล่ชิววี่ คามุคามุ ชาดำสตรอว์เบอรี่ 150 ก.",
+    "name_en": "Jele Chewy Kamu Kamu black-tea strawberry 150g",
+    "brand": "Jele",
+    "category": "Food & Dining",
+    "price_thb": 79,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เลอแปง ขนมปังแซนด์วิช 480 กรัม (แพ็ก 3 ชิ้น)",
+    "name_en": "Le Pan sandwich bread 480g (3-pack)",
+    "brand": "เลอแปง",
+    "category": "Food & Dining",
+    "price_thb": 115,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "นมสดพาสฯเมจิ ไฮโปรตีน 350 มล. ช็อกโกแลต",
+    "name_en": "Meiji hi-protein pasteurized milk chocolate 350ml",
+    "brand": "เมจิ",
+    "category": "Food & Dining",
+    "price_thb": 125,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "นมเปรี้ยวบีทาเก้นพร่อง ขวด 300 มล. (แพ็ก 6 ขวด)",
+    "name_en": "Betagen low-fat drinking yogurt 300ml (6-pack)",
+    "brand": "บีทาเก้น",
+    "category": "Food & Dining",
+    "price_thb": 118,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "นมเปรี้ยวดัชมิลล์ 100 มล. ผลไม้รวม แพ็ก 6",
+    "name_en": "Dutch Mill mixed-fruit yogurt drink 100ml (6-pack)",
+    "brand": "Dutchmill",
+    "category": "Food & Dining",
+    "price_thb": 46,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ดัชชี่ โยเกิร์ต โพรไบโอติก ผสมสตรอเบอร์รี 125 กรัม (แพ็ก 4 ชิ้น)",
+    "name_en": "Dutchie probiotic yogurt strawberry 125g (4-pack)",
+    "brand": "ดัชชี่",
+    "category": "Food & Dining",
+    "price_thb": 52,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โยเกิร์ต รสออริจินัล (ตราเมจิ) 90 กรัม แพ็ก 4",
+    "name_en": "Meiji original yogurt 90g (4-pack)",
+    "brand": "เมจิ",
+    "category": "Food & Dining",
+    "price_thb": 39,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซีพี ไข่ขาวเหลวพาสเจอร์ไรซ์ 430 มล.",
+    "name_en": "CP pasteurized liquid egg white 430ml",
+    "brand": "ซีพี",
+    "category": "Food & Dining",
+    "price_thb": 80,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซีพี โบโลน่าพริก 135 กรัม",
+    "name_en": "CP chili bologna 135g",
+    "brand": "ซีพี",
+    "category": "Food & Dining",
+    "price_thb": 36,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซูเปอร์เชฟ ไส้กรอกค็อกเทลไก่ 280 กรัม",
+    "name_en": "Super Chef chicken cocktail sausage 280g",
+    "brand": "ซูเปอร์เชฟ",
+    "category": "Food & Dining",
+    "price_thb": 49,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อีซี่โก ปลาแซลมอนย่างพร้อมซอสเทอริยากิแช่แข็ง",
+    "name_en": "EzyGo grilled salmon with teriyaki sauce (frozen)",
+    "brand": "อีซี่โก",
+    "category": "Food & Dining",
+    "price_thb": 205,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ข้าวขาหมูคากิและไข่พะโล้ (ตราซีพี) 340 กรัม",
+    "name_en": "CP braised pork leg rice with egg 340g",
+    "brand": "ซีพี",
+    "category": "Food & Dining",
+    "price_thb": 59,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อกไก่นุ่มกระเทียมพริกไทย ซีพี 80 กรัม",
+    "name_en": "CP tender chicken breast garlic-pepper 80g",
+    "brand": "ซีพี",
+    "category": "Food & Dining",
+    "price_thb": 40,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เต้าหู้หลอดไข่ไก่ ซีพีดีไลท์ (แพ็ก 4 ชิ้น)",
+    "name_en": "CP Delight egg tofu tube (4-pack)",
+    "brand": "ซีพี",
+    "category": "Food & Dining",
+    "price_thb": 38,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "มินนะมาเมะ ถั่วแระญี่ปุ่นแช่แข็ง 320 กรัม",
+    "name_en": "Minna Mame frozen edamame 320g",
+    "brand": "มินนะมาเมะ",
+    "category": "Food & Dining",
+    "price_thb": 45,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เลดี้เจน เค้กฝอยทองมะพร้าวอ่อน 0.5 ปอนด์",
+    "name_en": "Lady Jane foi thong young-coconut cake 0.5 lb",
+    "brand": "เลดี้เจน",
+    "category": "Food & Dining",
+    "price_thb": 199,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ขนมทองหยอด 500 กรัม",
+    "name_en": "Thong Yod (Thai golden-drop dessert) 500g",
+    "brand": "",
+    "category": "Food & Dining",
+    "price_thb": 99,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "The Nature สารสกัดจากเมล็ดองุ่น 1,000 มก. 30 เม็ด",
+    "name_en": "The Nature grape-seed extract 1000mg, 30 tablets",
+    "brand": "The Nature",
+    "category": "Health & Wellness",
+    "price_thb": 199,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Biocap ซิงค์ 30 แคปซูล",
+    "name_en": "Biocap Zinc, 30 capsules",
+    "brand": "Biocap",
+    "category": "Health & Wellness",
+    "price_thb": 149,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Biocap วิตามินบีรวม 30 แคปซูล",
+    "name_en": "Biocap Vitamin B complex, 30 capsules",
+    "brand": "Biocap",
+    "category": "Health & Wellness",
+    "price_thb": 149,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ดร.พงศ์ ทริปเปิล ซี1000 วิตามินซี 1000 มก. 60 เม็ด",
+    "name_en": "Dr.Pong Triple C1000 vitamin C 1000mg, 60 tablets",
+    "brand": "ดร.พงศ์",
+    "category": "Health & Wellness",
+    "price_thb": 315,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "บีไวส์ ไบโอ ซี 1000 มก. 15 เม็ด",
+    "name_en": "B-Wise Bio C 1000mg, 15 tablets",
+    "brand": "บีไวส์",
+    "category": "Health & Wellness",
+    "price_thb": 139,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "DHC วิตามิน ซี 30 วัน 60 แคปซูล",
+    "name_en": "DHC Vitamin C 30-day, 60 capsules",
+    "brand": "DHC",
+    "category": "Health & Wellness",
+    "price_thb": 149,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "VISTRA แซลมอน ฟิชออย 20 แคปซูล แพ็กคู่",
+    "name_en": "Vistra Salmon Fish Oil, 20 capsules (twin pack)",
+    "brand": "VISTRA",
+    "category": "Health & Wellness",
+    "price_thb": 129,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Nuui หนุย คอลลาเจน ไตรเปปไทด์ 10,000 มก. 6 ซอง",
+    "name_en": "Nuui collagen tripeptide 10000mg, 6 sachets",
+    "brand": "Nuui",
+    "category": "Health & Wellness",
+    "price_thb": 159,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Brand's ซุปไก่สกัดผสมวิตามินบีคอมเพล็กซ์และธาตุเหล็ก 60 เม็ด",
+    "name_en": "Brand's chicken essence with B-complex & iron, 60 tablets",
+    "brand": "Brand's",
+    "category": "Health & Wellness",
+    "price_thb": 349,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "แบรนด์โกลด์ ซุปไก่สกัด แมกนีเซียม 70 มล. แพ็ก 12 ขวด",
+    "name_en": "Brand's Gold chicken essence + magnesium 70ml (12-pack)",
+    "brand": "Brand's",
+    "category": "Health & Wellness",
+    "price_thb": 579,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "สก๊อตรังนกแท้ หวานน้อย ออริจินัล 150 มล. แพ็ก 6 ขวด",
+    "name_en": "Scotch genuine bird's nest less-sweet 150ml (6-pack)",
+    "brand": "Scotch",
+    "category": "Health & Wellness",
+    "price_thb": 435,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เอนชัวร์ วานิลลา 60.6 กรัม (แพ็ก 6)",
+    "name_en": "Ensure vanilla 60.6g (6-pack)",
+    "brand": "เอนชัวร์",
+    "category": "Health & Wellness",
+    "price_thb": 575,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "นมผงเอนชัวร์ โกลด์ กลิ่นวานิลลา 380 กรัม",
+    "name_en": "Ensure Gold vanilla powder 380g",
+    "brand": "เอนชัวร์",
+    "category": "Health & Wellness",
+    "price_thb": 539,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Posh Medica ซี ไฟเบอร์ ส้มเขียวหวาน 18 กรัม 6 ซอง",
+    "name_en": "Posh Medica C Fiber tangerine 18g, 6 sachets",
+    "brand": "Posh Medica",
+    "category": "Health & Wellness",
+    "price_thb": 222,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เซอร์เทนตี้ ผ้าอ้อมผู้ใหญ่ แบบเทป XL-XXL 19 ชิ้น",
+    "name_en": "Certainty adult tape diapers XL-XXL, 19 pcs",
+    "brand": "เซอร์เทนตี้",
+    "category": "Health & Wellness",
+    "price_thb": 445,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ไลฟ์รี่ กางเกงซึมซับสบาย ยกลัง 3 ห่อ (M-XL)",
+    "name_en": "Lifree absorbent pants, case of 3 packs (M-XL)",
+    "brand": "ไลฟ์รี่",
+    "category": "Health & Wellness",
+    "price_thb": 809,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "บิโอเร ยูวี อะควาริช วอเตอร์รี่ เอสเซนส์ ซันสกรีน SPF50+ 15 มล.",
+    "name_en": "Biore UV Aqua Rich Watery Essence sunscreen SPF50+ 15ml",
+    "brand": "บิโอเร",
+    "category": "Health & Wellness",
+    "price_thb": 129,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เซตาฟิล เดย์ลี่ เฟเชียล คลีนเซอร์ 236 มล.",
+    "name_en": "Cetaphil Daily Facial Cleanser 236ml",
+    "brand": "เซตาฟิล",
+    "category": "Health & Wellness",
+    "price_thb": 379,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Clear Nose เซรั่มกันแดด UV Sun Serum SPF50+ 28 มล.",
+    "name_en": "Clear Nose UV Sun Serum SPF50+ 28ml",
+    "brand": "Clear Nose",
+    "category": "Health & Wellness",
+    "price_thb": 196,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เซราวี อินวิซิเบิ้ล ไฮเดรติ้ง ซันสกรีน 75 มล.",
+    "name_en": "CeraVe Invisible Hydrating Sunscreen 75ml",
+    "brand": "เซราวี",
+    "category": "Health & Wellness",
+    "price_thb": 499,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "นีเวียคลีนซิ่งไมเซล่าวอเตอร์แอคเน่แคร์ 125 มล.",
+    "name_en": "Nivea Cleansing Micellar Water acne care 125ml",
+    "brand": "นีเวีย",
+    "category": "Health & Wellness",
+    "price_thb": 109,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "พอนด์ส โฟมล้างหน้า ไบรท์ มิราเคิล 50 กรัม (แพ็ก 3 ชิ้น)",
+    "name_en": "Pond's Bright Miracle face wash foam 50g (3-pack)",
+    "brand": "พอนด์ส",
+    "category": "Health & Wellness",
+    "price_thb": 207,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซิสเท็มม่า ยาสีฟัน อัลตร้า แคร์&โพรเทค ไอซี่มิ้นต์ 80 กรัม (แพ็ก 6 ชิ้น)",
+    "name_en": "Systema Ultra Care & Protect Icy Mint toothpaste 80g (6-pack)",
+    "brand": "ซิสเท็มม่า",
+    "category": "Health & Wellness",
+    "price_thb": 162,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "คอลเกต ยาสีฟัน รสยอดนิยม 100 กรัม (แพ็ก 6 ชิ้น)",
+    "name_en": "Colgate Great Regular Flavor toothpaste 100g (6-pack)",
+    "brand": "คอลเกต",
+    "category": "Health & Wellness",
+    "price_thb": 177,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "คอลเกต น้ำยาบ้วนปากพลักซ์ เปปเปอร์มินต์ 250 มล.",
+    "name_en": "Colgate Plax Peppermint mouthwash 250ml",
+    "brand": "คอลเกต",
+    "category": "Health & Wellness",
+    "price_thb": 87,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "แพนทีน แชมพู แฮร์ฟอลคอนโทรล 380 มล.",
+    "name_en": "Pantene Hair Fall Control shampoo 380ml",
+    "brand": "แพนทีน",
+    "category": "Health & Wellness",
+    "price_thb": 189,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซันซิล แชมพู เฮลธีเออร์ & ลอง 325 มล. แพ็กคู่",
+    "name_en": "Sunsilk Healthier & Long shampoo 325ml (twin pack)",
+    "brand": "ซันซิล",
+    "category": "Health & Wellness",
+    "price_thb": 169,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เฮดแอนด์โชว์เดอร์ แชมพู คูลเมนทอล 190 มล. (แพ็ก 3 ชิ้น)",
+    "name_en": "Head & Shoulders Cool Menthol shampoo 190ml (3-pack)",
+    "brand": "เฮดแอนด์โชว์เดอร์",
+    "category": "Health & Wellness",
+    "price_thb": 255,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โชกุบุสซึ ครีมอาบน้ำ ชมพู 400 มล.",
+    "name_en": "Shokubutsu shower cream (pink) 400ml",
+    "brand": "โชกุบุสซึ",
+    "category": "Health & Wellness",
+    "price_thb": 125,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อาเซปโซ บอดี้ วอช ไฮจินิค เฟรช 450 มล.",
+    "name_en": "Asepso Hygienic Fresh body wash 450ml",
+    "brand": "อาเซปโซ",
+    "category": "Health & Wellness",
+    "price_thb": 195,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เบนเนท สบู่วิตามินซีแอนด์อี ส้ม 130 กรัม (แพ็ก 4 ก้อน)",
+    "name_en": "Bennett vitamin C&E soap orange 130g (4-bar)",
+    "brand": "เบนเนท",
+    "category": "Health & Wellness",
+    "price_thb": 195,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ทเวลฟ์พลัส โรลออน ดับเบิ้ลไวท์ ซากุระ 20 มล. (แพ็ก 3 ชิ้น)",
+    "name_en": "Twelve Plus Double White Sakura roll-on 20ml (3-pack)",
+    "brand": "ทเวลฟ์พลัส",
+    "category": "Health & Wellness",
+    "price_thb": 140,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "12Plus แป้งเย็นเอ็กซ์ตร้าคูลชมพู 140 กรัม (แพ็ก 3 ชิ้น)",
+    "name_en": "12Plus Extra Cool powder pink 140g (3-pack)",
+    "brand": "ทเวลฟ์พลัส",
+    "category": "Health & Wellness",
+    "price_thb": 180,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "วาสลีน โลชัน เฮลธี ไบร์ทยูวี 300 มล. (แพ็กคู่)",
+    "name_en": "Vaseline Healthy Bright UV lotion 300ml (twin pack)",
+    "brand": "วาสลีน",
+    "category": "Health & Wellness",
+    "price_thb": 199,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซิตร้า โลชั่น AHA ทานาคา ยูวี 320 มล.",
+    "name_en": "Citra AHA Tanaka UV lotion 320ml",
+    "brand": "ซิตร้า",
+    "category": "Health & Wellness",
+    "price_thb": 165,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เบบี้มายด์ น้ำยาล้างจุดซ่อนเร้น เทนเดอร์ทัช 150 มล.",
+    "name_en": "Babi Mild feminine wash Tender Touch 150ml",
+    "brand": "เบบี้มายด์",
+    "category": "Health & Wellness",
+    "price_thb": 155,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "บรีส เอกเซล น้ำยาซักผ้า กลิ่น เฮฟเวน บลอสซั่ม 550 มล.",
+    "name_en": "Breeze Excel liquid detergent Heaven Blossom 550ml",
+    "brand": "บรีส",
+    "category": "Groceries",
+    "price_thb": 79,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "บรีสเอกเซล ผงซักฟอก แอคทีฟเฟรช 1,800 กรัม",
+    "name_en": "Breeze Excel powder detergent Active Fresh 1800g",
+    "brand": "บรีส",
+    "category": "Groceries",
+    "price_thb": 185,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โอโม พลัส น้ำยาซักผ้า พิงค์ ฟลอรัล คิส 1200 มล.",
+    "name_en": "Omo Plus liquid detergent Pink Floral Kiss 1200ml",
+    "brand": "โอโม",
+    "category": "Groceries",
+    "price_thb": 119,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ไฟน์ไลน์พลัส น้ำยาซักผ้า ซักกลางคืน 1250 มล.",
+    "name_en": "Fineline Plus night-wash liquid detergent 1250ml",
+    "brand": "ไฟน์ไลน์",
+    "category": "Groceries",
+    "price_thb": 179,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "แอทแทค น้ำยาซักผ้า เลดี้ อิลิแกนท์ สูตรน้ำ 600 มล.",
+    "name_en": "Attack Lady Elegant liquid detergent 600ml",
+    "brand": "แอทแทค",
+    "category": "Groceries",
+    "price_thb": 95,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "คอมฟอร์ท น้ำยาปรับผ้านุ่ม อัลตร้าฟ้า 1,050 มล.",
+    "name_en": "Comfort fabric softener Ultra Blue 1050ml",
+    "brand": "คอมฟอร์ท",
+    "category": "Groceries",
+    "price_thb": 99,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ดาวน์นี่ น้ำยาปรับผ้านุ่ม แพชชัน 300 มล.",
+    "name_en": "Downy fabric softener Passion 300ml",
+    "brand": "ดาวน์นี่",
+    "category": "Groceries",
+    "price_thb": 93,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ไฮยีน น้ำยาปรับผ้านุ่ม สีแดง 1800 มล.",
+    "name_en": "Hygiene fabric softener (red) 1800ml",
+    "brand": "ไฮยีน",
+    "category": "Groceries",
+    "price_thb": 90,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โอโม น้ำยาล้างจาน 400 มล.",
+    "name_en": "Omo dishwashing liquid 400ml",
+    "brand": "โอโม",
+    "category": "Groceries",
+    "price_thb": 53,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ซันไลต์ เลมอน แกลลอน 3200 มล.",
+    "name_en": "Sunlight lemon dishwashing liquid 3200ml",
+    "brand": "ซันไลต์",
+    "category": "Groceries",
+    "price_thb": 179,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "โทมิ น้ำยาล้างห้องน้ำ สีม่วง 850 มล. (แพ็ก 3 ชิ้น)",
+    "name_en": "Tomi toilet cleaner (purple) 850ml (3-pack)",
+    "brand": "โทมิ",
+    "category": "Groceries",
+    "price_thb": 139,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "วิกซอลสมาร์ท ม่วง 900 มล. (แพ็ก 3 ชิ้น)",
+    "name_en": "Vixol Smart (purple) toilet cleaner 900ml (3-pack)",
+    "brand": "วิกซอล",
+    "category": "Groceries",
+    "price_thb": 111,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เกลด เซ็นท์เต็ดเจลหอมปรับอากาศ กลิ่นโอเชี่ยน 180 กรัม",
+    "name_en": "Glade scented gel air freshener Ocean 180g",
+    "brand": "เกลด",
+    "category": "Groceries",
+    "price_thb": 89,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "อาท เหยื่อดักแมลงวัน 39 กรัม (แพ็ก 3 ชิ้น)",
+    "name_en": "ARS fly-bait trap 39g (3-pack)",
+    "brand": "อาท",
+    "category": "Groceries",
+    "price_thb": 199,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "คลีเน็กซ์ กระดาษเช็ดหน้าซอฟบ๊อกซ์ (แพ็ก 2 ห่อ)",
+    "name_en": "Kleenex facial tissue soft box (2-pack)",
+    "brand": "คลีเน็กซ์",
+    "category": "Groceries",
+    "price_thb": 147,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "สก๊อตต์ทาวเวล แบบแผ่น 84 แผ่น (1 แพ็ก/3 ห่อ)",
+    "name_en": "Scott paper towel 84 sheets (pack of 3 rolls)",
+    "brand": "สก๊อตต์",
+    "category": "Groceries",
+    "price_thb": 89,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "SMARTHOME หม้อทอดไร้น้ำมัน 5.5 ลิตร รุ่น MV-1406",
+    "name_en": "Smarthome air fryer 5.5L model MV-1406",
+    "brand": "SMARTHOME",
+    "category": "Shopping",
+    "price_thb": 779,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "SMARTHOME กาต้มน้ำไฟฟ้า 1.8 ลิตร รุ่น CA-2024",
+    "name_en": "Smarthome electric kettle 1.8L model CA-2024",
+    "brand": "SMARTHOME",
+    "category": "Shopping",
+    "price_thb": 199,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "My Home หม้อหุงข้าว 1.8 ลิตร รุ่น A706T-MH",
+    "name_en": "My Home rice cooker 1.8L model A706T-MH",
+    "brand": "My Home",
+    "category": "Shopping",
+    "price_thb": 399,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "SAMSUNG ไมโครเวฟ 20L รุ่น MS20A3010ALST",
+    "name_en": "Samsung microwave 20L model MS20A3010ALST",
+    "brand": "SAMSUNG",
+    "category": "Shopping",
+    "price_thb": 1850,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ACONATIC ตู้เย็น 2 ประตู รุ่น AN FR220 ขนาด 7.8Q",
+    "name_en": "Aconatic 2-door refrigerator 7.8 cu.ft model AN-FR220",
+    "brand": "ACONATIC",
+    "category": "Shopping",
+    "price_thb": 4990,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "SMARTHOME เครื่องปั่นอเนกประสงค์ รุ่น BD-1510",
+    "name_en": "Smarthome multi-purpose blender model BD-1510",
+    "brand": "SMARTHOME",
+    "category": "Shopping",
+    "price_thb": 386,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "SMARTHOME เตาแก๊สสแตนเลส SM-GA2H-03",
+    "name_en": "Smarthome stainless gas stove SM-GA2H-03",
+    "brand": "SMARTHOME",
+    "category": "Shopping",
+    "price_thb": 569,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "TIN TIN กระทะเทฟล่อนก้นลึก ขนาด 18cm. รุ่น B00023",
+    "name_en": "Tin Tin deep non-stick pan 18cm model B00023",
+    "brand": "TIN TIN",
+    "category": "Shopping",
+    "price_thb": 169,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Sunday Story แก้วน้ำเก็บความเย็นพาสเทล",
+    "name_en": "Sunday Story pastel insulated tumbler",
+    "brand": "Sunday Story",
+    "category": "Shopping",
+    "price_thb": 199,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Zebra ช้อน-ส้อมลายหยดน้ำ",
+    "name_en": "Zebra spoon & fork water-drop pattern",
+    "brand": "Zebra",
+    "category": "Shopping",
+    "price_thb": 159,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "Seagull กรรไกรอเนกประสงค์ รุ่น คอมฟี่",
+    "name_en": "Seagull multi-purpose scissors Comfy",
+    "brand": "Seagull",
+    "category": "Shopping",
+    "price_thb": 119,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "กระดาษรองหม้อทอด 20 CM. (90 ชิ้นแถมฟรี 40 ชิ้น)",
+    "name_en": "Air-fryer liner paper 20cm (90 + 40 free)",
+    "brand": "",
+    "category": "Shopping",
+    "price_thb": 99,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "กระเช้าแบรนด์สำเร็จรูปแบบที่ 3 (New look)",
+    "name_en": "Brand's ready gift basket type 3 (New look)",
+    "brand": "Brand's",
+    "category": "Shopping",
+    "price_thb": 489,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "เจริญบุญ ชุดตักบาตรอาหารแห้ง",
+    "name_en": "Charoen Boon dry-food alms set",
+    "brand": "เจริญบุญ",
+    "category": "Shopping",
+    "price_thb": 45,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "ธรรมมงคล เทียนพรรษา ขนาด 5X50 แกะสลักลาย (คู่)",
+    "name_en": "Thammongkol Buddhist Lent candle 5x50 carved (pair)",
+    "brand": "ธรรมมงคล",
+    "category": "Shopping",
+    "price_thb": 359,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "บุญรักษา ธูปหอมไร้ควัน 10 นิ้ว",
+    "name_en": "Boonraksa smokeless incense 10 inch",
+    "brand": "บุญรักษา",
+    "category": "Shopping",
+    "price_thb": 45,
+    "source": "7-eleven-allonline"
+  },
+  {
+    "name_th": "พระยานาค ไม้ขีดไฟกลักใหญ่ 180 ก้าน (แพ็ก 10 กล่อง)",
+    "name_en": "Phaya Nak large matchbox 180 sticks (10-box)",
+    "brand": "พระยานาค",
+    "category": "Shopping",
+    "price_thb": 85,
+    "source": "7-eleven-allonline"
+  }
+]
